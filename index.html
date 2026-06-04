@@ -15,21 +15,16 @@
 <meta name="description" content="Gonzo Diary — first-person dispatches written in the tradition of Dr. Hunter S. Thompson. No editors. No press pass. No apologies.">
 <link rel="canonical" href="https://gonzodiary.com/">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-
-<!-- Open Graph -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Gonzo Diary">
 <meta property="og:title" content="GONZO DIARY — dispatches from the burning edge">
 <meta property="og:description" content="First-person dispatches written in the tradition of Dr. Hunter S. Thompson. No editors. No press pass. No apologies.">
 <meta property="og:url" content="https://gonzodiary.com/">
 <meta property="og:image" content="https://gonzodiary.com/assets/hunter_full_3.jpg">
-
-<!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="GONZO DIARY — dispatches from the burning edge">
 <meta name="twitter:description" content="First-person dispatches written in the tradition of Dr. Hunter S. Thompson. No editors. No press pass. No apologies.">
 <meta name="twitter:image" content="https://gonzodiary.com/assets/hunter_full_3.jpg">
-
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Oswald:wght@400;500;600;700&family=Special+Elite&display=swap" rel="stylesheet">
@@ -68,7 +63,7 @@
     100%{transform:translate(115vw,-4vh) rotate(3deg);opacity:0}
   }
   @keyframes flap{from{transform:scaleY(1) rotate(-2deg)}to{transform:scaleY(.55) rotate(2deg)}}
-  @media (prefers-reduced-motion: reduce){.bats{display:none}}
+  @media(prefers-reduced-motion:reduce){.bats{display:none}}
 
   /* ============ HERO ============ */
   .hero{position:relative;min-height:96vh;display:flex;flex-direction:column;border-bottom:4px solid var(--mustard);
@@ -80,7 +75,7 @@
     padding:20px 0;font-family:var(--cond);text-transform:uppercase;letter-spacing:1.5px;font-size:14px}
   .nav .brand{font-family:var(--display);font-size:24px;letter-spacing:1px}
   .nav .brand b{color:var(--ember)}
-  .nav .menu{display:flex;gap:26px;align-items:center}
+  .nav .menu{display:flex;gap:22px;align-items:center}
   .nav .menu a{color:var(--bone-dim);transition:.18s}
   .nav .menu a:hover{color:var(--mustard)}
   .hero-body{position:relative;z-index:6;flex:1;display:flex;flex-direction:column;justify-content:center;padding:40px 0 110px;max-width:640px}
@@ -179,7 +174,7 @@
     .feat{grid-template-columns:1fr}
     .feat .lead{border-right:none;border-bottom:3px solid var(--ink)}
     .wall{grid-template-columns:1fr;max-width:420px;margin:0 auto}
-    .nav .menu{gap:14px;font-size:12px}
+    .nav .menu{gap:12px;font-size:11px}
   }
 </style>
 </head>
@@ -187,10 +182,7 @@
 
 <section class="hero">
   <div class="shade"></div>
-
-  <!-- the bat country flyover -->
   <div class="bats" id="bats" aria-hidden="true"></div>
-
   <div class="wrap" style="position:relative;z-index:6;display:flex;flex-direction:column;flex:1">
     <nav class="nav">
       <a class="brand" href="index.html">GONZO<b>·</b>DIARY</a>
@@ -198,6 +190,7 @@
         <a href="log.html">The Log</a>
         <a href="the-doctor.html">The Doctor</a>
         <a href="books.html">The Books</a>
+        <a href="videos.html">The Footage</a>
         <a href="#wall">The Wall</a>
       </div>
     </nav>
@@ -276,7 +269,11 @@
     <div class="mk">GONZO<span class="d">DIARY</span></div>
     <div class="creed">★ no editors · no apologies · no press pass ★</div>
     <div class="links">
-      <a href="log.html">The Log</a><a href="the-doctor.html">The Doctor</a><a href="books.html">The Books</a><a href="#wall">The Wall</a>
+      <a href="log.html">The Log</a>
+      <a href="the-doctor.html">The Doctor</a>
+      <a href="books.html">The Books</a>
+      <a href="videos.html">The Footage</a>
+      <a href="#wall">The Wall</a>
     </div>
     <div class="fine">gonzodiary.com — a personal tribute, written in the tradition of Dr. Hunter S. Thompson.<br>Everything herein is the author's fault. © 2026. Print it out. Burn it after reading.</div>
   </div>
@@ -284,7 +281,6 @@
 
 <script>
 (function(){
-  /* ---- featured dispatch from JSON ---- */
   var box = document.getElementById('featured');
   fetch('data/dispatches.json')
     .then(function(r){ return r.json(); })
@@ -310,24 +306,20 @@
     return String(s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
   }
 
-  /* ---- bat country flyover ---- */
   var batsBox = document.getElementById('bats');
-  if (batsBox && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    var BAT_SVG = '<svg viewBox="0 0 48 22" xmlns="http://www.w3.org/2000/svg">' +
-      '<path fill="#070504" d="M0 12 Q8 -4 16 4 Q20 -3 24 4 Q28 -3 32 4 Q40 -4 48 12 Q36 6 26 11 Q25 15 24 16 Q23 15 22 11 Q12 6 0 12 Z"/>' +
-      '</svg>';
+  if(batsBox && !window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var BAT_SVG = '<svg viewBox="0 0 48 22" xmlns="http://www.w3.org/2000/svg"><path fill="#070504" d="M0 12 Q8 -4 16 4 Q20 -3 24 4 Q28 -3 32 4 Q40 -4 48 12 Q36 6 26 11 Q25 15 24 16 Q23 15 22 11 Q12 6 0 12 Z"/></svg>';
     var COUNT = 9;
-    for (var i = 0; i < COUNT; i++) {
+    for(var i = 0; i < COUNT; i++){
       var b = document.createElement('div');
       b.className = 'bat';
-      b.style.setProperty('--dur', (5.5 + Math.random() * 4).toFixed(2) + 's');
-      b.style.setProperty('--delay', (Math.random() * 2.4).toFixed(2) + 's');
-      b.style.setProperty('--size', Math.round(26 + Math.random() * 34) + 'px');
+      b.style.setProperty('--dur',(5.5 + Math.random() * 4).toFixed(2) + 's');
+      b.style.setProperty('--delay',(Math.random() * 2.4).toFixed(2) + 's');
+      b.style.setProperty('--size',Math.round(26 + Math.random() * 34) + 'px');
       b.style.top = Math.round(8 + Math.random() * 55) + '%';
       b.innerHTML = BAT_SVG;
       batsBox.appendChild(b);
     }
-    /* clean up after the flock has passed */
     setTimeout(function(){ if(batsBox.parentNode){ batsBox.parentNode.removeChild(batsBox); } }, 13000);
   }
 })();
