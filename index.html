@@ -76,6 +76,7 @@
   .epi b{color:var(--bone)}
   .trib{margin-top:18px;font-family:var(--stamp);font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--bone-dim)}
   .trib b{color:var(--mustard)}
+  .trib a:hover{color:var(--mustard)}
   .scroll{position:absolute;z-index:6;bottom:24px;left:50%;transform:translateX(-50%);
     font-family:var(--stamp);font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--bone-dim);
     text-align:center;animation:bob 2.4s ease-in-out infinite}
@@ -103,12 +104,10 @@
   .kick .no{background:var(--ember);color:var(--ink);padding:2px 9px;margin-right:8px}
   .feat h3{font-family:var(--display);text-transform:uppercase;line-height:.92;letter-spacing:-1px;
     font-size:clamp(30px,4.4vw,52px);margin-bottom:16px}
-  .feat h3 mark{background:var(--mustard);color:var(--ink);padding:0 6px}
   .dateline{font-family:var(--stamp);font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--bone-dim);margin-bottom:18px}
   .dateline b{color:var(--mustard)}
   .feat p{font-size:15px;color:var(--bone-dim);margin-bottom:13px;max-width:58ch}
-  .feat p::first-letter{font-family:var(--display);font-size:52px;float:left;line-height:.7;padding:6px 10px 0 0;color:var(--ember)}
-  .redact{background:var(--bone);color:var(--bone);user-select:none;padding:0 4px}
+  .feat p:first-of-type::first-letter{font-family:var(--display);font-size:52px;float:left;line-height:.7;padding:6px 10px 0 0;color:var(--ember)}
   .readon{margin-top:20px;display:inline-flex;gap:10px;font-family:var(--cond);text-transform:uppercase;
     letter-spacing:1.5px;font-size:14px;border:2px solid var(--mustard);color:var(--mustard);padding:10px 20px;transition:.18s}
   .readon:hover{background:var(--mustard);color:var(--ink);transform:translate(-2px,-2px)}
@@ -161,7 +160,7 @@
     .feat{grid-template-columns:1fr}
     .feat .lead{border-right:none;border-bottom:3px solid var(--ink)}
     .wall{grid-template-columns:1fr;max-width:420px;margin:0 auto}
-    .nav .menu{display:none}
+    .nav .menu{gap:14px;font-size:12px}
   }
 </style>
 </head>
@@ -171,18 +170,19 @@
   <div class="shade"></div>
   <div class="wrap" style="position:relative;z-index:6;display:flex;flex-direction:column;flex:1">
     <nav class="nav">
-      <div class="brand">GONZO<b>·</b>DIARY</div>
+      <a class="brand" href="index.html">GONZO<b>·</b>DIARY</a>
       <div class="menu">
-        <a href="#log">The Log</a>
+        <a href="log.html">The Log</a>
+        <a href="the-doctor.html">The Doctor</a>
+        <a href="books.html">The Books</a>
         <a href="#wall">The Wall</a>
-        <a href="#quote">The Creed</a>
       </div>
     </nav>
     <div class="hero-body">
-      <div class="eyebrow"><span class="ln"></span> Vol. I — No. 1 · filed 2:14 a.m.</div>
+      <div class="eyebrow"><span class="ln"></span> Vol. I · filed 2:14 a.m.</div>
       <h1>GONZO<span class="d">DIARY</span></h1>
       <p class="epi">First‑person dispatches from <b>inside</b> the story. No editors. No press pass. No apologies. You take the ticket, I take the ride and write down what it cost.</p>
-      <div class="trib">In the tradition of <b>Dr. Hunter S. Thompson</b> · 1937–2005</div>
+      <div class="trib">In the tradition of <b><a href="the-doctor.html">Dr. Hunter S. Thompson</a></b> · 1937–2005</div>
     </div>
     <div class="scroll">read on<br>▼</div>
   </div>
@@ -191,11 +191,11 @@
 <div class="ticker">
   <div class="run">
     <span><i>NOW:</i> third coffee, fourth bad decision</span>
-    <span>// dispatch no. 1 went up at 2 a.m.</span>
+    <span>// the latest dispatch is in the log</span>
     <span><i>WEATHER:</i> humid, paranoid, sirens</span>
     <span>// they towed the car again</span>
     <span><i>NOW:</i> third coffee, fourth bad decision</span>
-    <span>// dispatch no. 1 went up at 2 a.m.</span>
+    <span>// the latest dispatch is in the log</span>
     <span><i>WEATHER:</i> humid, paranoid, sirens</span>
     <span>// they towed the car again</span>
   </div>
@@ -205,13 +205,8 @@
   <div class="wrap">
     <div class="secthead"><h2>The latest <span class="d">dispatch</span></h2><span class="sub">// straight off the typewriter</span></div>
     <div class="feat">
-      <article class="lead">
-        <div class="kick"><span class="no">DISPATCH 1</span> the long way to nowhere</div>
-        <h3>Forty‑one hours awake and the <mark>county fair</mark> would not stop screaming</h3>
-        <div class="dateline">FILED <b>2:14 A.M.</b> · MAHONING COUNTY · WRITTEN FROM A PAYPHONE THAT SHOULD NOT EXIST</div>
-        <p>We had two notebooks, a dead phone, and a vague conviction that the truth was somewhere near the funnel‑cake stand. The plan, such as it was, collapsed around midnight when a man in a foam mascot suit started reciting the county budget from memory — and that is when I knew the night had teeth.</p>
-        <p>By dawn I had filled three pages, lost one shoe, and learned more about local zoning enforcement than any reasonable person survives. The rest — the part with the <span class="redact">█████████</span> and the sheriff's nephew — keeps until I'm somewhere with a lock on the door.</p>
-        <a href="#" class="readon">Read the whole mess →</a>
+      <article class="lead" id="featured">
+        <div class="kick">loading the latest…</div>
       </article>
       <aside class="desk">
         <div class="label">From the desk</div>
@@ -250,7 +245,7 @@
 <section class="band" id="quote">
   <div class="bg"></div>
   <blockquote>The story was supposed to be about the parade. It was never about the <mark>parade.</mark></blockquote>
-  <cite>— from dispatch no. 1, written in the dark</cite>
+  <cite>— from the diary, written in the dark</cite>
 </section>
 
 <footer>
@@ -258,11 +253,40 @@
     <div class="mk">GONZO<span class="d">DIARY</span></div>
     <div class="creed">★ no editors · no apologies · no press pass ★</div>
     <div class="links">
-      <a href="#log">The Log</a><a href="#wall">The Wall</a><a href="#quote">The Creed</a>
+      <a href="log.html">The Log</a><a href="the-doctor.html">The Doctor</a><a href="books.html">The Books</a><a href="#wall">The Wall</a>
     </div>
     <div class="fine">gonzodiary.com — a personal tribute, written in the tradition of Dr. Hunter S. Thompson.<br>Everything herein is the author's fault. © 2026. Print it out. Burn it after reading.</div>
   </div>
 </footer>
+
+<script>
+(function(){
+  var box = document.getElementById('featured');
+  fetch('data/dispatches.json')
+    .then(function(r){ return r.json(); })
+    .then(function(data){
+      var list = (data.dispatches || []).slice().sort(function(a,b){ return b.id - a.id; });
+      if(!list.length){ return fallback(); }
+      var d = list[0];
+      var paras = (d.body || []).slice(0,2);
+      box.innerHTML =
+        '<div class="kick"><span class="no">DISPATCH ' + d.id + '</span>' + esc(d.kicker) + '</div>' +
+        '<h3>' + esc(d.title) + '</h3>' +
+        '<div class="dateline">FILED <b>' + esc(d.time) + '</b> · ' + esc(d.location).toUpperCase() + ' · FROM ' + esc(d.filed_from).toUpperCase() + '</div>' +
+        paras.map(function(p){ return '<p>' + esc(p) + '</p>'; }).join('') +
+        '<a href="dispatch.html?id=' + d.id + '" class="readon">Read the whole mess &rarr;</a>';
+    })
+    .catch(fallback);
+  function fallback(){
+    box.innerHTML = '<div class="kick">the wire is down</div>' +
+      '<h3>Nothing filed yet</h3><p>The night is young. Check the log.</p>' +
+      '<a href="log.html" class="readon">The Log &rarr;</a>';
+  }
+  function esc(s){
+    return String(s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  }
+})();
+</script>
 
 </body>
 </html>
