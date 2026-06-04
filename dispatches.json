@@ -1,0 +1,19 @@
+{
+  "dispatches": [
+    {
+      "id": 1,
+      "title": "Forty-one hours awake and the county fair would not stop screaming",
+      "kicker": "the long way to nowhere",
+      "date": "2026-06-04",
+      "time": "2:14 A.M.",
+      "location": "Mahoning County",
+      "filed_from": "a payphone that should not exist",
+      "tags": ["field report", "county fair"],
+      "teaser": "We had two notebooks, a dead phone, and a vague conviction that the truth was somewhere near the funnel-cake stand.",
+      "body": [
+        "We had two notebooks, a dead phone, and a vague conviction that the truth was somewhere near the funnel-cake stand. The plan, such as it was, collapsed around midnight when a man in a foam mascot suit started reciting the county budget from memory — and that is when I knew the night had teeth.",
+        "By dawn I had filled three pages, lost one shoe, and learned more about local zoning enforcement than any reasonable person survives. The rest — the part with the sheriff's nephew — keeps until I'm somewhere with a lock on the door."
+      ]
+    }
+  ]
+}
