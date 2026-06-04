@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HVSLXBEGKW"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HVSLXBEGKW');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Books — GONZO DIARY</title>
+<meta name="description" content="The Gonzo Canon — Hunter S. Thompson's essential books, in reading order, with notes from the Gonzo Diary desk.">
+<link rel="canonical" href="https://gonzodiary.com/books.html">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gonzo Diary">
+<meta property="og:title" content="The Books — GONZO DIARY">
+<meta property="og:description" content="The Gonzo Canon — the Doctor's essential works and where to get them.">
+<meta property="og:url" content="https://gonzodiary.com/books.html">
+<meta property="og:image" content="https://gonzodiary.com/assets/hunter_full_3.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Oswald:wght@400;500;600;700&family=Special+Elite&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0c0a09; --ink-2:#16110e; --panel:#1b1410;
+    --bone:#f3e9d6; --bone-dim:#c9bda6;
+    --orange:#ff6a1a; --ember:#ff3d18; --blood:#c01018;
+    --mustard:#f2b21a;
+    --line:rgba(243,233,214,.16);
+    --display:'Anton',sans-serif; --cond:'Oswald',sans-serif;
+    --type:'Courier Prime',monospace; --stamp:'Special Elite',monospace;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--ink);color:var(--bone);font-family:var(--type);line-height:1.6;overflow-x:hidden}
+  body::after{content:"";position:fixed;inset:0;z-index:9000;pointer-events:none;opacity:.28;mix-blend-mode:overlay;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+
+  header{border-bottom:4px solid var(--mustard);background:var(--ink-2)}
+  .nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0;
+    font-family:var(--cond);text-transform:uppercase;letter-spacing:1.5px;font-size:14px}
+  .nav .brand{font-family:var(--display);font-size:24px;letter-spacing:1px}
+  .nav .brand b{color:var(--ember)}
+  .nav .menu{display:flex;gap:26px;align-items:center}
+  .nav .menu a{color:var(--bone-dim);transition:.18s}
+  .nav .menu a:hover{color:var(--mustard)}
+  .nav .menu a.on{color:var(--mustard)}
+
+  .pagehead{padding:54px 0 16px}
+  .pagehead h1{font-family:var(--display);font-size:clamp(44px,8.5vw,104px);text-transform:uppercase;
+    letter-spacing:-2px;line-height:.82}
+  .pagehead h1 .d{color:var(--orange)}
+  .pagehead .sub{font-family:var(--stamp);font-size:13px;letter-spacing:2px;text-transform:uppercase;
+    color:var(--mustard);margin-top:14px}
+  .ftc{font-family:var(--stamp);font-size:12px;color:var(--bone-dim);border:1px dashed var(--ember);
+    padding:12px 16px;margin:22px 0 34px;max-width:640px;transform:rotate(-.6deg)}
+  .ftc b{color:var(--ember)}
+
+  .shelf{display:grid;grid-template-columns:1fr;border-top:3px solid var(--mustard);margin-bottom:70px}
+  .book{display:grid;grid-template-columns:80px 1fr auto;gap:24px;align-items:center;
+    padding:28px;border-bottom:1px solid var(--line);transition:.18s}
+  .book:hover{background:var(--ink-2)}
+  .book .yr{font-family:var(--display);font-size:30px;color:var(--ember);transform:rotate(-4deg);text-align:center}
+  .book h2{font-family:var(--cond);font-weight:600;font-size:25px;line-height:1.05;text-transform:uppercase;margin-bottom:8px}
+  .book .note{font-size:14px;color:var(--bone-dim);max-width:62ch}
+  .book .essential{display:inline-block;font-family:var(--stamp);font-size:10px;border:1px solid var(--mustard);
+    color:var(--mustard);padding:1px 8px;text-transform:uppercase;letter-spacing:1px;margin-left:10px;transform:rotate(3deg)}
+  .buy{display:flex;flex-direction:column;gap:10px;min-width:170px}
+  .buy a{display:block;text-align:center;font-family:var(--cond);text-transform:uppercase;letter-spacing:1.5px;
+    font-size:13px;padding:10px 18px;transition:.18s}
+  .buy .indie{background:var(--mustard);color:var(--ink);border:2px solid var(--mustard)}
+  .buy .indie:hover{background:transparent;color:var(--mustard)}
+  .buy .amz{border:2px solid var(--bone-dim);color:var(--bone-dim)}
+  .buy .amz:hover{border-color:var(--bone);color:var(--bone)}
+
+  footer{padding:44px 0 52px;text-align:center;border-top:4px solid var(--ink-2)}
+  footer .creed{font-family:var(--stamp);font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--mustard)}
+  footer .fine{font-size:11px;color:var(--bone-dim);opacity:.6;margin-top:14px;line-height:1.6}
+
+  @media(max-width:880px){
+    .book{grid-template-columns:1fr;gap:14px}
+    .book .yr{text-align:left}
+    .buy{flex-direction:row}
+    .buy a{flex:1}
+    .nav .menu{gap:16px;font-size:12px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav class="nav">
+      <a class="brand" href="index.html">GONZO<b>·</b>DIARY</a>
+      <div class="menu">
+        <a href="log.html">The Log</a>
+        <a href="the-doctor.html">The Doctor</a>
+        <a href="books.html" class="on">The Books</a>
+        <a href="index.html#wall">The Wall</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="pagehead">
+    <h1>The Gonzo <span class="d">Canon</span></h1>
+    <div class="sub">// required reading. there will be a test. the test is your life.</div>
+  </div>
+
+  <div class="ftc"><b>FULL DISCLOSURE:</b> links to the books may pay this diary a small commission. The Doctor would want you to buy them anyway.</div>
+
+  <div class="shelf">
+
+    <div class="book">
+      <div class="yr">'71</div>
+      <div>
+        <h2>Fear and Loathing in Las Vegas<span class="essential">start here</span></h2>
+        <p class="note">The savage journey to the heart of the American Dream. Two men, one convertible, a trunk full of trouble, and the single most electric piece of prose American journalism ever produced. If you read one, read this one.</p>
+      </div>
+      <div class="buy">
+        <a class="indie" href="https://bookshop.org/search?keywords=fear%20and%20loathing%20in%20las%20vegas%20hunter%20s%20thompson" target="_blank" rel="noopener">Buy Indie</a>
+        <a class="amz" href="https://www.amazon.com/s?k=fear+and+loathing+in+las+vegas+hunter+s+thompson" target="_blank" rel="noopener">Amazon</a>
+      </div>
+    </div>
+
+    <div class="book">
+      <div class="yr">'67</div>
+      <div>
+        <h2>Hell's Angels</h2>
+        <p class="note">Before gonzo had a name — a year riding with the most feared motorcycle gang in America, right up until they stomped him for it. The book that proved the only way to report the story is from inside it.</p>
+      </div>
+      <div class="buy">
+        <a class="indie" href="https://bookshop.org/search?keywords=hells%20angels%20hunter%20s%20thompson" target="_blank" rel="noopener">Buy Indie</a>
+        <a class="amz" href="https://www.amazon.com/s?k=hells+angels+hunter+s+thompson" target="_blank" rel="noopener">Amazon</a>
+      </div>
+    </div>
+
+    <div class="book">
+      <div class="yr">'73</div>
+      <div>
+        <h2>Fear and Loathing on the Campaign Trail '72</h2>
+        <p class="note">The 1972 presidential race, covered like a crime in progress. Still the most honest book ever written about American politics, because it never pretended to be objective about any of it.</p>
+      </div>
+      <div class="buy">
+        <a class="indie" href="https://bookshop.org/search?keywords=fear%20and%20loathing%20on%20the%20campaign%20trail%20hunter%20s%20thompson" target="_blank" rel="noopener">Buy Indie</a>
+        <a class="amz" href="https://www.amazon.com/s?k=fear+and+loathing+campaign+trail+72+thompson" target="_blank" rel="noopener">Amazon</a>
+      </div>
+    </div>
+
+    <div class="book">
+      <div class="yr">'98</div>
+      <div>
+        <h2>The Rum Diary<span class="essential">our namesake</span></h2>
+        <p class="note">Written in his twenties, published decades later — a young journalist drinking his way through San Juan and filing the wreckage. The blueprint for every diary kept from inside the story, this one included.</p>
+      </div>
+      <div class="buy">
+        <a class="indie" href="https://bookshop.org/search?keywords=the%20rum%20diary%20hunter%20s%20thompson" target="_blank" rel="noopener">Buy Indie</a>
+        <a class="amz" href="https://www.amazon.com/s?k=the+rum+diary+hunter+s+thompson" target="_blank" rel="noopener">Amazon</a>
+      </div>
+    </div>
+
+    <div class="book">
+      <div class="yr">'79</div>
+      <div>
+        <h2>The Great Shark Hunt</h2>
+        <p class="note">The big anthology — the Kentucky Derby piece that accidentally invented gonzo, the Ali fights, Nixon's funeral-in-waiting, a decade of dispatches. The deep end. Dive in after the first three.</p>
+      </div>
+      <div class="buy">
+        <a class="indie" href="https://bookshop.org/search?keywords=the%20great%20shark%20hunt%20hunter%20s%20thompson" target="_blank" rel="noopener">Buy Indie</a>
+        <a class="amz" href="https://www.amazon.com/s?k=the+great+shark+hunt+hunter+s+thompson" target="_blank" rel="noopener">Amazon</a>
+      </div>
+    </div>
+
+    <div class="book">
+      <div class="yr">'97</div>
+      <div>
+        <h2>The Proud Highway</h2>
+        <p class="note">The letters, 1955–1967. The Doctor wrote thousands of them and kept carbons of everything, because he knew. Watching the voice assemble itself in real time is the best writing education money can buy.</p>
+      </div>
+      <div class="buy">
+        <a class="indie" href="https://bookshop.org/search?keywords=the%20proud%20highway%20hunter%20s%20thompson" target="_blank" rel="noopener">Buy Indie</a>
+        <a class="amz" href="https://www.amazon.com/s?k=the+proud+highway+hunter+s+thompson" target="_blank" rel="noopener">Amazon</a>
+      </div>
+    </div>
+
+    <div class="book">
+      <div class="yr">'03</div>
+      <div>
+        <h2>Kingdom of Fear</h2>
+        <p class="note">The late memoir — childhood crimes in Louisville, war with the Aspen sheriff's office, the long defense of Owl Farm. Uneven, unrepentant, and the closest thing to an autobiography he ever allowed.</p>
+      </div>
+      <div class="buy">
+        <a class="indie" href="https://bookshop.org/search?keywords=kingdom%20of%20fear%20hunter%20s%20thompson" target="_blank" rel="noopener">Buy Indie</a>
+        <a class="amz" href="https://www.amazon.com/s?k=kingdom+of+fear+hunter+s+thompson" target="_blank" rel="noopener">Amazon</a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div class="creed">★ no editors · no apologies · no press pass ★</div>
+    <div class="fine">gonzodiary.com — a personal tribute, written in the tradition of Dr. Hunter S. Thompson.<br>Everything herein is the author's fault. © 2026.</div>
+  </div>
+</footer>
+
+</body>
+</html>
