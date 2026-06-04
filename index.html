@@ -247,7 +247,7 @@
         <figcaption class="cap">the doctor, in color</figcaption>
       </figure>
       <figure class="print p2">
-        <img src="assets/hunter_full_2.jpg" alt="Sepia ink-splatter portrait — when the going gets weird, the weird turn pro">
+        <img src="assets/hunter_full_2.jpg" alt="Sepia ink-splatter portrait with typewriter text">
         <figcaption class="cap">weird, turned pro</figcaption>
       </figure>
       <figure class="print p3">
@@ -282,7 +282,7 @@
 <script>
 (function(){
   var box = document.getElementById('featured');
-  fetch('data/dispatches.json')
+  fetch('dispatches.json')
     .then(function(r){ return r.json(); })
     .then(function(data){
       var list = (data.dispatches || []).slice().sort(function(a,b){ return b.id - a.id; });
