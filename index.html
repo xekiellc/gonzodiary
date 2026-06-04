@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GONZO DIARY — dispatches from the burning edge</title>
+<meta name="description" content="Gonzo Diary — first-person dispatches written in the tradition of Dr. Hunter S. Thompson. No editors. No press pass. No apologies.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Oswald:wght@400;500;600;700&family=Special+Elite&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0c0a09; --ink-2:#16110e; --panel:#1b1410;
+    --bone:#f3e9d6; --bone-dim:#c9bda6;
+    --orange:#ff6a1a; --ember:#ff3d18; --blood:#c01018;
+    --teal:#13a08c; --mustard:#f2b21a;
+    --line:rgba(243,233,214,.16);
+    --display:'Anton',sans-serif; --cond:'Oswald',sans-serif;
+    --type:'Courier Prime',monospace; --stamp:'Special Elite',monospace;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{background:var(--ink);color:var(--bone);font-family:var(--type);line-height:1.6;overflow-x:hidden}
+  body::after{content:"";position:fixed;inset:0;z-index:9000;pointer-events:none;opacity:.28;mix-blend-mode:overlay;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+
+  /* ============ HERO ============ */
+  .hero{position:relative;min-height:96vh;display:flex;flex-direction:column;border-bottom:4px solid var(--mustard);
+    background:url('assets/hunter_full_3.jpg') no-repeat;background-size:cover;background-position:center right}
+  .hero .shade{position:absolute;inset:0;
+    background:linear-gradient(90deg,rgba(12,10,9,.94) 0%,rgba(12,10,9,.82) 34%,rgba(12,10,9,.35) 62%,rgba(12,10,9,.08) 100%),
+    linear-gradient(0deg,var(--ink) 0%,transparent 22%)}
+  .nav{position:relative;z-index:6;display:flex;justify-content:space-between;align-items:center;
+    padding:20px 0;font-family:var(--cond);text-transform:uppercase;letter-spacing:1.5px;font-size:14px}
+  .nav .brand{font-family:var(--display);font-size:24px;letter-spacing:1px}
+  .nav .brand b{color:var(--ember)}
+  .nav .menu{display:flex;gap:26px;align-items:center}
+  .nav .menu a{color:var(--bone-dim);transition:.18s}
+  .nav .menu a:hover{color:var(--mustard)}
+  .nav .subbtn{border:2px solid var(--mustard);color:var(--mustard)!important;padding:6px 16px}
+  .nav .subbtn:hover{background:var(--mustard);color:var(--ink)!important}
+  .hero-body{position:relative;z-index:6;flex:1;display:flex;flex-direction:column;justify-content:center;padding:40px 0 110px;max-width:640px}
+  .eyebrow{font-family:var(--stamp);font-size:13px;letter-spacing:3px;text-transform:uppercase;color:var(--mustard);
+    margin-bottom:20px;display:flex;align-items:center;gap:14px}
+  .eyebrow .ln{height:2px;width:60px;background:var(--ember)}
+  .hero h1{font-family:var(--display);text-transform:uppercase;line-height:.82;letter-spacing:-2px;
+    font-size:clamp(64px,11vw,160px);color:var(--bone);text-shadow:5px 6px 0 var(--blood),10px 12px 0 rgba(0,0,0,.4)}
+  .hero h1 .d{display:block;color:var(--orange);-webkit-text-stroke:2px var(--ink);text-shadow:5px 6px 0 var(--ink)}
+  .epi{max-width:36ch;margin-top:26px;font-size:clamp(15px,2vw,18px);color:var(--bone-dim);
+    border-left:3px solid var(--ember);padding-left:18px}
+  .epi b{color:var(--bone)}
+  .trib{margin-top:18px;font-family:var(--stamp);font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--bone-dim)}
+  .trib b{color:var(--mustard)}
+  .scroll{position:absolute;z-index:6;bottom:24px;left:50%;transform:translateX(-50%);
+    font-family:var(--stamp);font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--bone-dim);
+    text-align:center;animation:bob 2.4s ease-in-out infinite}
+  @keyframes bob{50%{transform:translate(-50%,8px)}}
+
+  /* ============ TICKER ============ */
+  .ticker{background:var(--ember);color:var(--ink);overflow:hidden;white-space:nowrap;border-bottom:4px solid var(--ink)}
+  .ticker .run{display:inline-block;padding:9px 0;animation:slide 32s linear infinite;
+    font-family:var(--cond);font-weight:600;font-size:14px;letter-spacing:1px;text-transform:uppercase}
+  .ticker .run span{margin:0 24px}
+  .ticker .run i{font-style:normal;color:var(--bone)}
+  @keyframes slide{to{transform:translateX(-50%)}}
+
+  /* ============ SECTIONS ============ */
+  section.block{border-bottom:4px solid var(--ink-2)}
+  .secthead{display:flex;align-items:baseline;gap:18px;padding:46px 0 6px;flex-wrap:wrap}
+  .secthead h2{font-family:var(--display);font-size:clamp(32px,6vw,64px);text-transform:uppercase;letter-spacing:-1px}
+  .secthead h2 .d{color:var(--orange)}
+  .secthead .sub{font-family:var(--stamp);font-size:13px;letter-spacing:1px;text-transform:uppercase;color:var(--mustard)}
+
+  /* featured dispatch */
+  .feat{display:grid;grid-template-columns:1.5fr 1fr;border-top:3px solid var(--mustard);margin:14px 0 52px}
+  .feat .lead{padding:36px 34px 40px;border-right:3px solid var(--ink-2);background:var(--ink-2)}
+  .kick{font-family:var(--stamp);font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--ember);margin-bottom:14px}
+  .kick .no{background:var(--ember);color:var(--ink);padding:2px 9px;margin-right:8px}
+  .feat h3{font-family:var(--display);text-transform:uppercase;line-height:.92;letter-spacing:-1px;
+    font-size:clamp(30px,4.4vw,52px);margin-bottom:16px}
+  .feat h3 mark{background:var(--mustard);color:var(--ink);padding:0 6px}
+  .dateline{font-family:var(--stamp);font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--bone-dim);margin-bottom:18px}
+  .dateline b{color:var(--mustard)}
+  .feat p{font-size:15px;color:var(--bone-dim);margin-bottom:13px;max-width:58ch}
+  .feat p::first-letter{font-family:var(--display);font-size:52px;float:left;line-height:.7;padding:6px 10px 0 0;color:var(--ember)}
+  .redact{background:var(--bone);color:var(--bone);user-select:none;padding:0 4px}
+  .readon{margin-top:20px;display:inline-flex;gap:10px;font-family:var(--cond);text-transform:uppercase;
+    letter-spacing:1.5px;font-size:14px;border:2px solid var(--mustard);color:var(--mustard);padding:10px 20px;transition:.18s}
+  .readon:hover{background:var(--mustard);color:var(--ink);transform:translate(-2px,-2px)}
+  .feat .desk{padding:36px 30px;background:var(--panel)}
+  .feat .desk .label{font-family:var(--display);text-transform:uppercase;font-size:22px;
+    border-bottom:3px solid var(--ember);padding-bottom:8px;margin-bottom:16px}
+  .feat .desk dl{font-family:var(--stamp);font-size:13px;line-height:1.7}
+  .feat .desk dt{color:var(--mustard);text-transform:uppercase;letter-spacing:1px}
+  .feat .desk dd{margin-bottom:10px;color:var(--bone-dim)}
+  .feat .desk .note{font-family:var(--stamp);transform:rotate(-2deg);border:1px dashed var(--ember);
+    padding:13px 15px;font-size:12px;line-height:1.6;background:rgba(255,61,24,.1);margin-top:18px;color:var(--bone-dim)}
+  .feat .desk .note b{color:var(--ember)}
+
+  /* ============ THE WALL ============ */
+  .wall{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;padding:30px 0 64px}
+  .print{position:relative;background:#f5f1e6;padding:14px 14px 48px;transform:rotate(var(--r,-2deg));
+    box-shadow:0 14px 34px rgba(0,0,0,.55);transition:transform .25s ease}
+  .print:hover{transform:rotate(0) scale(1.03);z-index:3}
+  .print img{display:block;width:100%;height:auto}
+  .print .cap{position:absolute;left:0;right:0;bottom:12px;text-align:center;
+    font-family:var(--stamp);font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#3a332c}
+  .print::before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%) rotate(-3deg);
+    width:92px;height:26px;background:rgba(242,178,26,.78);box-shadow:0 2px 6px rgba(0,0,0,.25);z-index:2}
+  .print.p2{--r:1.6deg}
+  .print.p3{--r:-1.2deg}
+
+  /* log */
+  .log{display:grid;grid-template-columns:repeat(2,1fr);border-top:3px solid var(--mustard);margin:14px 0 52px}
+  .entry{padding:26px 28px;border-bottom:1px solid var(--line);position:relative;transition:.18s}
+  .entry:nth-child(odd){border-right:1px solid var(--line)}
+  .entry:hover{background:var(--ink-2)}
+  .entry .meta{font-family:var(--stamp);font-size:11px;letter-spacing:1.5px;text-transform:uppercase;
+    display:flex;justify-content:space-between;margin-bottom:11px;color:var(--bone-dim)}
+  .entry .meta .pin{color:var(--ember)}
+  .entry h4{font-family:var(--cond);font-weight:600;font-size:23px;line-height:1.08;text-transform:uppercase;margin-bottom:9px}
+  .entry h4:hover{color:var(--mustard)}
+  .entry p{font-size:14px;color:var(--bone-dim)}
+  .entry .tag{position:absolute;top:24px;right:26px;font-family:var(--stamp);font-size:10px;
+    border:1px solid var(--ember);color:var(--ember);padding:1px 7px;text-transform:uppercase;letter-spacing:1px;transform:rotate(6deg)}
+
+  /* quote band */
+  .band{position:relative;text-align:center;padding:66px 28px;border-bottom:4px solid var(--ink);overflow:hidden}
+  .band .bg{position:absolute;inset:-30%;z-index:0;filter:blur(60px) saturate(1.2);opacity:.55;
+    background:conic-gradient(from 90deg at 50% 50%,#ff3d18,#f2b21a,#13a08c,#c01018,#ff3d18);animation:churn 50s linear infinite}
+  @keyframes churn{to{transform:rotate(360deg)}}
+  .band blockquote{position:relative;z-index:1;font-family:var(--display);text-transform:uppercase;
+    font-size:clamp(28px,5vw,56px);line-height:1.02;letter-spacing:-.5px;max-width:20ch;margin:0 auto;text-shadow:3px 4px 0 var(--ink)}
+  .band blockquote mark{background:none;color:var(--mustard)}
+  .band cite{position:relative;z-index:1;display:block;font-family:var(--stamp);font-style:normal;font-size:13px;
+    letter-spacing:2px;text-transform:uppercase;color:var(--bone);margin-top:22px}
+
+  /* footer */
+  footer{padding:48px 0 56px;text-align:center}
+  footer .mk{font-family:var(--display);font-size:clamp(44px,11vw,128px);text-transform:uppercase;letter-spacing:-3px;line-height:.82}
+  footer .mk .d{color:var(--orange);-webkit-text-stroke:1.5px var(--ink)}
+  footer .creed{font-family:var(--stamp);font-size:13px;letter-spacing:2px;text-transform:uppercase;margin:18px 0;color:var(--mustard)}
+  footer .links{font-family:var(--cond);text-transform:uppercase;letter-spacing:1px;font-size:13px;display:flex;
+    gap:22px;justify-content:center;flex-wrap:wrap;color:var(--bone-dim)}
+  footer .links a:hover{color:var(--ember)}
+  footer .fine{font-size:11px;color:var(--bone-dim);opacity:.6;margin-top:22px;line-height:1.6}
+
+  @media(max-width:880px){
+    .hero{background-position:68% center}
+    .feat{grid-template-columns:1fr}
+    .feat .lead{border-right:none;border-bottom:3px solid var(--ink)}
+    .log{grid-template-columns:1fr}
+    .entry:nth-child(odd){border-right:none}
+    .wall{grid-template-columns:1fr;max-width:420px;margin:0 auto}
+    .nav .menu{display:none}
+  }
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="shade"></div>
+  <div class="wrap" style="position:relative;z-index:6;display:flex;flex-direction:column;flex:1">
+    <nav class="nav">
+      <div class="brand">GONZO<b>·</b>DIARY</div>
+      <div class="menu">
+        <a href="#log">The Log</a>
+        <a href="#wall">The Wall</a>
+        <a href="#quote">The Creed</a>
+      </div>
+    </nav>
+    <div class="hero-body">
+      <div class="eyebrow"><span class="ln"></span> Vol. I — No. 1 · filed 2:14 a.m.</div>
+      <h1>GONZO<span class="d">DIARY</span></h1>
+      <p class="epi">First‑person dispatches from <b>inside</b> the story. No editors. No press pass. No apologies. You take the ticket, I take the ride and write down what it cost.</p>
+      <div class="trib">In the tradition of <b>Dr. Hunter S. Thompson</b> · 1937–2005</div>
+    </div>
+    <div class="scroll">read on<br>▼</div>
+  </div>
+</section>
+
+<div class="ticker">
+  <div class="run">
+    <span><i>NOW:</i> third coffee, fourth bad decision</span>
+    <span>// dispatch no. 1 went up at 2 a.m.</span>
+    <span><i>WEATHER:</i> humid, paranoid, sirens</span>
+    <span>// they towed the car again</span>
+    <span><i>NOW:</i> third coffee, fourth bad decision</span>
+    <span>// dispatch no. 1 went up at 2 a.m.</span>
+    <span><i>WEATHER:</i> humid, paranoid, sirens</span>
+    <span>// they towed the car again</span>
+  </div>
+</div>
+
+<section class="block" id="log">
+  <div class="wrap">
+    <div class="secthead"><h2>The latest <span class="d">dispatch</span></h2><span class="sub">// straight off the typewriter</span></div>
+    <div class="feat">
+      <article class="lead">
+        <div class="kick"><span class="no">DISPATCH 1</span> the long way to nowhere</div>
+        <h3>Forty‑one hours awake and the <mark>county fair</mark> would not stop screaming</h3>
+        <div class="dateline">FILED <b>2:14 A.M.</b> · MAHONING COUNTY · WRITTEN FROM A PAYPHONE THAT SHOULD NOT EXIST</div>
+        <p>We had two notebooks, a dead phone, and a vague conviction that the truth was somewhere near the funnel‑cake stand. The plan, such as it was, collapsed around midnight when a man in a foam mascot suit started reciting the county budget from memory — and that is when I knew the night had teeth.</p>
+        <p>By dawn I had filled three pages, lost one shoe, and learned more about local zoning enforcement than any reasonable person survives. The rest — the part with the <span class="redact">█████████</span> and the sheriff's nephew — keeps until I'm somewhere with a lock on the door.</p>
+        <a href="#" class="readon">Read the whole mess →</a>
+      </article>
+      <aside class="desk">
+        <div class="label">From the desk</div>
+        <dl>
+          <dt>Currently</dt><dd>Parked behind a Waffle House, engine ticking.</dd>
+          <dt>Soundtrack</dt><dd>AM radio, mostly static, occasionally gospel.</dd>
+          <dt>On the record</dt><dd>Nothing. Everything's off the record until it isn't.</dd>
+          <dt>Open tabs</dt><dd>Records request, two warrants, one obituary.</dd>
+        </dl>
+        <div class="note"><b>NOTE TO SELF:</b> stop promising the editor a clean draft. There is no editor. There is no draft. There is only the diary and whatever crawled out of it tonight.</div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="wall">
+  <div class="wrap">
+    <div class="secthead"><h2>The <span class="d">Wall</span></h2><span class="sub">// art from the bunker</span></div>
+    <div class="wall">
+      <figure class="print">
+        <img src="assets/hunter_full_1.jpg" alt="Splatter watercolor portrait of the Doctor, aviators and cigarette">
+        <figcaption class="cap">the doctor, in color</figcaption>
+      </figure>
+      <figure class="print p2">
+        <img src="assets/hunter_full_2.jpg" alt="Sepia ink-splatter portrait — when the going gets weird, the weird turn pro">
+        <figcaption class="cap">weird, turned pro</figcaption>
+      </figure>
+      <figure class="print p3">
+        <img src="assets/hunter_full_4.jpg" alt="Black ink sketch profile with splatter">
+        <figcaption class="cap">study in ink, no. 4</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="quote">
+  <div class="bg"></div>
+  <blockquote>The story was supposed to be about the parade. It was never about the <mark>parade.</mark></blockquote>
+  <cite>— from dispatch no. 1, written in the dark</cite>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="mk">GONZO<span class="d">DIARY</span></div>
+    <div class="creed">★ no editors · no apologies · no press pass ★</div>
+    <div class="links">
+      <a href="#log">The Log</a><a href="#wall">The Wall</a><a href="#quote">The Creed</a>
+    </div>
+    <div class="fine">gonzodiary.com — a personal tribute, written in the tradition of Dr. Hunter S. Thompson.<br>Everything herein is the author's fault. © 2026. Print it out. Burn it after reading.</div>
+  </div>
+</footer>
+
+</body>
+</html>
