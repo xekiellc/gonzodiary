@@ -118,7 +118,7 @@
 <script>
 (function(){
   var grid = document.getElementById('log');
-  fetch('data/dispatches.json')
+  fetch('dispatches.json')
     .then(function(r){ return r.json(); })
     .then(function(data){
       var list = (data.dispatches || []).slice().sort(function(a,b){ return b.id - a.id; });
