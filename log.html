@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HVSLXBEGKW"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HVSLXBEGKW');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Log — GONZO DIARY</title>
+<meta name="description" content="The complete log of Gonzo Diary dispatches — first-person field reports written in the tradition of Dr. Hunter S. Thompson.">
+<link rel="canonical" href="https://gonzodiary.com/log.html">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gonzo Diary">
+<meta property="og:title" content="The Log — GONZO DIARY">
+<meta property="og:description" content="Every dispatch. Every entry is true. Some of it happened.">
+<meta property="og:url" content="https://gonzodiary.com/log.html">
+<meta property="og:image" content="https://gonzodiary.com/assets/hunter_full_3.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Oswald:wght@400;500;600;700&family=Special+Elite&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0c0a09; --ink-2:#16110e; --panel:#1b1410;
+    --bone:#f3e9d6; --bone-dim:#c9bda6;
+    --orange:#ff6a1a; --ember:#ff3d18; --blood:#c01018;
+    --mustard:#f2b21a;
+    --line:rgba(243,233,214,.16);
+    --display:'Anton',sans-serif; --cond:'Oswald',sans-serif;
+    --type:'Courier Prime',monospace; --stamp:'Special Elite',monospace;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--ink);color:var(--bone);font-family:var(--type);line-height:1.6;overflow-x:hidden}
+  body::after{content:"";position:fixed;inset:0;z-index:9000;pointer-events:none;opacity:.28;mix-blend-mode:overlay;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+
+  header{border-bottom:4px solid var(--mustard);background:var(--ink-2)}
+  .nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0;
+    font-family:var(--cond);text-transform:uppercase;letter-spacing:1.5px;font-size:14px}
+  .nav .brand{font-family:var(--display);font-size:24px;letter-spacing:1px}
+  .nav .brand b{color:var(--ember)}
+  .nav .menu{display:flex;gap:26px;align-items:center}
+  .nav .menu a{color:var(--bone-dim);transition:.18s}
+  .nav .menu a:hover{color:var(--mustard)}
+  .nav .menu a.on{color:var(--mustard)}
+
+  .pagehead{padding:54px 0 30px}
+  .pagehead h1{font-family:var(--display);font-size:clamp(48px,9vw,110px);text-transform:uppercase;
+    letter-spacing:-2px;line-height:.82}
+  .pagehead h1 .d{color:var(--orange)}
+  .pagehead .sub{font-family:var(--stamp);font-size:13px;letter-spacing:2px;text-transform:uppercase;
+    color:var(--mustard);margin-top:14px}
+
+  .log{display:grid;grid-template-columns:repeat(2,1fr);border-top:3px solid var(--mustard);margin:10px 0 70px}
+  .entry{display:block;padding:28px;border-bottom:1px solid var(--line);position:relative;transition:.18s}
+  .entry:nth-child(odd){border-right:1px solid var(--line)}
+  .entry:hover{background:var(--ink-2)}
+  .entry .meta{font-family:var(--stamp);font-size:11px;letter-spacing:1.5px;text-transform:uppercase;
+    display:flex;justify-content:space-between;gap:14px;margin-bottom:11px;color:var(--bone-dim)}
+  .entry .meta .pin{color:var(--ember)}
+  .entry h2{font-family:var(--cond);font-weight:600;font-size:24px;line-height:1.08;text-transform:uppercase;margin-bottom:9px}
+  .entry:hover h2{color:var(--mustard)}
+  .entry p{font-size:14px;color:var(--bone-dim)}
+  .entry .no{position:absolute;top:24px;right:26px;font-family:var(--stamp);font-size:11px;
+    border:1px solid var(--ember);color:var(--ember);padding:1px 8px;letter-spacing:1px;transform:rotate(6deg)}
+  .empty{padding:60px 28px;font-family:var(--stamp);color:var(--bone-dim);text-align:center;grid-column:1/-1}
+
+  footer{padding:44px 0 52px;text-align:center;border-top:4px solid var(--ink-2)}
+  footer .creed{font-family:var(--stamp);font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--mustard)}
+  footer .fine{font-size:11px;color:var(--bone-dim);opacity:.6;margin-top:14px;line-height:1.6}
+
+  @media(max-width:880px){
+    .log{grid-template-columns:1fr}
+    .entry:nth-child(odd){border-right:none}
+    .nav .menu{gap:16px;font-size:12px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav class="nav">
+      <a class="brand" href="index.html">GONZO<b>·</b>DIARY</a>
+      <div class="menu">
+        <a href="log.html" class="on">The Log</a>
+        <a href="the-doctor.html">The Doctor</a>
+        <a href="books.html">The Books</a>
+        <a href="index.html#wall">The Wall</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="pagehead">
+    <h1>The <span class="d">Log</span></h1>
+    <div class="sub">// every entry is true. some of it happened.</div>
+  </div>
+  <div class="log" id="log"></div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div class="creed">★ no editors · no apologies · no press pass ★</div>
+    <div class="fine">gonzodiary.com — a personal tribute, written in the tradition of Dr. Hunter S. Thompson.<br>Everything herein is the author's fault. © 2026.</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var grid = document.getElementById('log');
+  fetch('data/dispatches.json')
+    .then(function(r){ return r.json(); })
+    .then(function(data){
+      var list = (data.dispatches || []).slice().sort(function(a,b){ return b.id - a.id; });
+      if(!list.length){
+        grid.innerHTML = '<div class="empty">Nothing filed yet. The night is young.</div>';
+        return;
+      }
+      grid.innerHTML = list.map(function(d){
+        var dt = new Date(d.date + 'T12:00:00');
+        var dateStr = dt.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}).toUpperCase();
+        return '<a class="entry" href="dispatch.html?id=' + d.id + '">' +
+          '<span class="no">NO. ' + d.id + '</span>' +
+          '<div class="meta"><span>' + dateStr + '</span><span class="pin">&#8982; ' + esc(d.location) + '</span></div>' +
+          '<h2>' + esc(d.title) + '</h2>' +
+          '<p>' + esc(d.teaser) + '</p>' +
+        '</a>';
+      }).join('');
+    })
+    .catch(function(){
+      grid.innerHTML = '<div class="empty">The log is jammed. Refresh and try again.</div>';
+    });
+  function esc(s){
+    return String(s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  }
+})();
+</script>
+
+</body>
+</html>
