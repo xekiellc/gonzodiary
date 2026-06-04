@@ -13,6 +13,23 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>GONZO DIARY — dispatches from the burning edge</title>
 <meta name="description" content="Gonzo Diary — first-person dispatches written in the tradition of Dr. Hunter S. Thompson. No editors. No press pass. No apologies.">
+<link rel="canonical" href="https://gonzodiary.com/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gonzo Diary">
+<meta property="og:title" content="GONZO DIARY — dispatches from the burning edge">
+<meta property="og:description" content="First-person dispatches written in the tradition of Dr. Hunter S. Thompson. No editors. No press pass. No apologies.">
+<meta property="og:url" content="https://gonzodiary.com/">
+<meta property="og:image" content="https://gonzodiary.com/assets/hunter_full_3.jpg">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GONZO DIARY — dispatches from the burning edge">
+<meta name="twitter:description" content="First-person dispatches written in the tradition of Dr. Hunter S. Thompson. No editors. No press pass. No apologies.">
+<meta name="twitter:image" content="https://gonzodiary.com/assets/hunter_full_3.jpg">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Oswald:wght@400;500;600;700&family=Special+Elite&display=swap" rel="stylesheet">
@@ -118,20 +135,6 @@
   .print.p2{--r:1.6deg}
   .print.p3{--r:-1.2deg}
 
-  /* log */
-  .log{display:grid;grid-template-columns:repeat(2,1fr);border-top:3px solid var(--mustard);margin:14px 0 52px}
-  .entry{padding:26px 28px;border-bottom:1px solid var(--line);position:relative;transition:.18s}
-  .entry:nth-child(odd){border-right:1px solid var(--line)}
-  .entry:hover{background:var(--ink-2)}
-  .entry .meta{font-family:var(--stamp);font-size:11px;letter-spacing:1.5px;text-transform:uppercase;
-    display:flex;justify-content:space-between;margin-bottom:11px;color:var(--bone-dim)}
-  .entry .meta .pin{color:var(--ember)}
-  .entry h4{font-family:var(--cond);font-weight:600;font-size:23px;line-height:1.08;text-transform:uppercase;margin-bottom:9px}
-  .entry h4:hover{color:var(--mustard)}
-  .entry p{font-size:14px;color:var(--bone-dim)}
-  .entry .tag{position:absolute;top:24px;right:26px;font-family:var(--stamp);font-size:10px;
-    border:1px solid var(--ember);color:var(--ember);padding:1px 7px;text-transform:uppercase;letter-spacing:1px;transform:rotate(6deg)}
-
   /* quote band */
   .band{position:relative;text-align:center;padding:66px 28px;border-bottom:4px solid var(--ink);overflow:hidden}
   .band .bg{position:absolute;inset:-30%;z-index:0;filter:blur(60px) saturate(1.2);opacity:.55;
@@ -157,8 +160,6 @@
     .hero{background-position:68% center}
     .feat{grid-template-columns:1fr}
     .feat .lead{border-right:none;border-bottom:3px solid var(--ink)}
-    .log{grid-template-columns:1fr}
-    .entry:nth-child(odd){border-right:none}
     .wall{grid-template-columns:1fr;max-width:420px;margin:0 auto}
     .nav .menu{display:none}
   }
@@ -206,62 +207,4 @@
     <div class="feat">
       <article class="lead">
         <div class="kick"><span class="no">DISPATCH 1</span> the long way to nowhere</div>
-        <h3>Forty‑one hours awake and the <mark>county fair</mark> would not stop screaming</h3>
-        <div class="dateline">FILED <b>2:14 A.M.</b> · MAHONING COUNTY · WRITTEN FROM A PAYPHONE THAT SHOULD NOT EXIST</div>
-        <p>We had two notebooks, a dead phone, and a vague conviction that the truth was somewhere near the funnel‑cake stand. The plan, such as it was, collapsed around midnight when a man in a foam mascot suit started reciting the county budget from memory — and that is when I knew the night had teeth.</p>
-        <p>By dawn I had filled three pages, lost one shoe, and learned more about local zoning enforcement than any reasonable person survives. The rest — the part with the <span class="redact">█████████</span> and the sheriff's nephew — keeps until I'm somewhere with a lock on the door.</p>
-        <a href="#" class="readon">Read the whole mess →</a>
-      </article>
-      <aside class="desk">
-        <div class="label">From the desk</div>
-        <dl>
-          <dt>Currently</dt><dd>Parked behind a Waffle House, engine ticking.</dd>
-          <dt>Soundtrack</dt><dd>AM radio, mostly static, occasionally gospel.</dd>
-          <dt>On the record</dt><dd>Nothing. Everything's off the record until it isn't.</dd>
-          <dt>Open tabs</dt><dd>Records request, two warrants, one obituary.</dd>
-        </dl>
-        <div class="note"><b>NOTE TO SELF:</b> stop promising the editor a clean draft. There is no editor. There is no draft. There is only the diary and whatever crawled out of it tonight.</div>
-      </aside>
-    </div>
-  </div>
-</section>
-
-<section class="block" id="wall">
-  <div class="wrap">
-    <div class="secthead"><h2>The <span class="d">Wall</span></h2><span class="sub">// art from the bunker</span></div>
-    <div class="wall">
-      <figure class="print">
-        <img src="assets/hunter_full_1.jpg" alt="Splatter watercolor portrait of the Doctor, aviators and cigarette">
-        <figcaption class="cap">the doctor, in color</figcaption>
-      </figure>
-      <figure class="print p2">
-        <img src="assets/hunter_full_2.jpg" alt="Sepia ink-splatter portrait — when the going gets weird, the weird turn pro">
-        <figcaption class="cap">weird, turned pro</figcaption>
-      </figure>
-      <figure class="print p3">
-        <img src="assets/hunter_full_4.jpg" alt="Black ink sketch profile with splatter">
-        <figcaption class="cap">study in ink, no. 4</figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
-
-<section class="band" id="quote">
-  <div class="bg"></div>
-  <blockquote>The story was supposed to be about the parade. It was never about the <mark>parade.</mark></blockquote>
-  <cite>— from dispatch no. 1, written in the dark</cite>
-</section>
-
-<footer>
-  <div class="wrap">
-    <div class="mk">GONZO<span class="d">DIARY</span></div>
-    <div class="creed">★ no editors · no apologies · no press pass ★</div>
-    <div class="links">
-      <a href="#log">The Log</a><a href="#wall">The Wall</a><a href="#quote">The Creed</a>
-    </div>
-    <div class="fine">gonzodiary.com — a personal tribute, written in the tradition of Dr. Hunter S. Thompson.<br>Everything herein is the author's fault. © 2026. Print it out. Burn it after reading.</div>
-  </div>
-</footer>
-
-</body>
-</html>
+        <h3>Forty‑one hours awake and the <mark>county
