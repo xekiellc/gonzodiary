@@ -44,7 +44,7 @@
     font-family:var(--cond);text-transform:uppercase;letter-spacing:1.5px;font-size:14px}
   .nav .brand{font-family:var(--display);font-size:24px;letter-spacing:1px}
   .nav .brand b{color:var(--ember)}
-  .nav .menu{display:flex;gap:26px;align-items:center}
+  .nav .menu{display:flex;gap:22px;align-items:center}
   .nav .menu a{color:var(--bone-dim);transition:.18s}
   .nav .menu a:hover{color:var(--mustard)}
 
@@ -72,7 +72,10 @@
   footer{padding:44px 0 52px;text-align:center;border-top:4px solid var(--ink-2)}
   footer .creed{font-family:var(--stamp);font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--mustard)}
   footer .fine{font-size:11px;color:var(--bone-dim);opacity:.6;margin-top:14px;line-height:1.6}
-  @media(max-width:880px){ .nav .menu{gap:16px;font-size:12px} }
+
+  @media(max-width:880px){
+    .nav .menu{gap:12px;font-size:11px}
+  }
 </style>
 </head>
 <body>
@@ -85,6 +88,7 @@
         <a href="log.html">The Log</a>
         <a href="the-doctor.html">The Doctor</a>
         <a href="books.html">The Books</a>
+        <a href="videos.html">The Footage</a>
         <a href="index.html#wall">The Wall</a>
       </div>
     </nav>
@@ -104,7 +108,7 @@
 (function(){
   var box = document.getElementById('art');
   var id = parseInt(new URLSearchParams(location.search).get('id'), 10);
-  fetch('data/dispatches.json')
+  fetch('dispatches.json')
     .then(function(r){ return r.json(); })
     .then(function(data){
       var d = (data.dispatches || []).find(function(x){ return x.id === id; });
